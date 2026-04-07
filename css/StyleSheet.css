@@ -59,7 +59,7 @@ button:hover ~ .custom-cursor {
 }
 
 body {
-  overflow: hidden; /* required for smooth scroll */
+  /*overflow: hidden;*/  /* required for smooth scroll */
 }
 /*.hero {
   background-image: url('../images/2151005751.jpg');
