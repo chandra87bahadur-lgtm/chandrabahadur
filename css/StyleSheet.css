@@ -1,0 +1,285 @@
+﻿* {
+    margin:0;padding:0;
+    box-sizing:border-box;
+}
+div:after {
+    content:'';
+    display:block;
+    clear:both;
+}
+body {
+    font-family: "Poppins", sans-serif !important;
+    background-color: #fff;
+    /*background-image: url('../images/webbg.jpg');
+    background-size:cover;*/
+  
+}
+  html, body {
+  height: auto;
+}
+  /* Cursor design */
+body {
+  cursor: url('cursor.png'), auto;
+}
+
+
+.custom-cursor {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease;
+  z-index: 9999;
+}
+
+/* Hover effect */
+a:hover ~ .custom-cursor,
+button:hover ~ .custom-cursor {
+  transform: translate(-50%, -50%) scale(1.8);
+}
+
+/* Glow Cursor */
+.custom-cursor {
+    /* Glow Cursor */
+  /*box-shadow: 0 0 15px rgba(255,255,255,0.8);*/
+  /* Gradient Cursor */
+  /*background: linear-gradient(45deg, #ff6b6b, #5f27cd);*/
+}
+
+/* Cursor style for mobile */
+@media (max-width: 768px) {
+  .custom-cursor {
+    display: none;
+  }
+}
+
+body {
+  overflow: hidden; /* required for smooth scroll */
+}
+/*.hero {
+  background-image: url('../images/2151005751.jpg');
+  
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  position:relative;z-index:0;
+}*/
+/*.hero:after {
+   content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: #27065b;
+  opacity: 0.5;
+}*/
+
+/* Video hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+  text-align: center;
+}
+
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+
+
+
+
+}
+
+.hero .content {
+  position: relative;
+  z-index: 1;
+  padding-top: 100px;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.60);
+  z-index: 0;
+   
+}
+.hero h1 {
+    font-family: "Odibee Sans", sans-serif;
+           font-weight: 700;
+           font-size:100px;
+}
+.hero p {
+    width:80%;
+    font-size:16px;
+    margin:0 auto;
+}
+/* professionalSum */
+.professionalSum p{
+    line-height:1.5;font-size:20px;
+}
+.mypicBox img {
+    width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: top;
+  border-radius:20px 50px 50px 20px;
+}
+.professionContent {
+    padding:100px 0;
+}
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .footer {
+            background: #212529;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+
+        /* role playing */
+         .section-title {
+        font-size: 2.5rem;
+        font-weight: 700;letter-spacing: -.02rem;
+        font-family: "DM Sans", sans-serif !important;
+    }
+
+    .role-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        padding: 25px;
+        transition: 0.3s;
+        height: 100%;
+    }
+
+    .role-card:hover {
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .role-title {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 10px;
+        color: #000;
+    }
+
+    .role-text {
+        font-size: 0.95rem;
+      
+    }
+
+    /* Senior level */
+     .timeline {
+        position: relative;
+        margin-left: 20px;
+        padding-left: 20px;
+        border-left: 2px solid rgba(255,255,255,0.1);
+    }
+
+    .timeline-item {
+        position: relative;
+        margin-bottom: 40px;
+        padding-left: 20px;
+    }
+
+    .timeline-item::before {
+        content: "";
+        position: absolute;
+        left: -11px;
+        top: 5px;
+        width: 12px;
+        height: 12px;
+        background: #38bdf8;
+        border-radius: 50%;
+        box-shadow: 0 0 10px #38bdf8;
+    }
+
+    .timeline-title {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #000;
+        margin-bottom: 8px;
+    }
+
+    .timeline-text {
+        font-size: 0.95rem;
+  
+        line-height: 1.6;
+    }
+
+    .timeline-item:hover .timeline-title {
+        color: #000;
+    }
+
+    .timeline-item:hover {
+        transform: translateX(5px);
+        transition: 0.3s;
+    }
+
+    /* Experience */
+     .skill-box {
+        background: rgba(255,255,255,0.05);
+        backdrop-filter: blur(12px);
+        border-radius: 15px;
+        padding: 25px;
+        margin-bottom: 25px;
+        transition: 0.3s;
+    }
+
+    .skill-box:hover {
+        transform: translateY(-6px);
+        background: rgba(255,255,255,0.08);
+    }
+
+    .skill-title {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #000;
+    }
+
+    .skill-text {
+        font-size: 0.95rem;
+
+        margin-bottom: 15px;
+    }
+
+    .progress {
+        height: 6px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .progress-bar {
+        background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+    }

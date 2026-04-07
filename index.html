@@ -1,0 +1,546 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandra Bahadur | Senior Web Designer</title>
+    <link href="css/StyleSheet.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   
+ 
+    <link href="js/accessibility-widget.css" rel="stylesheet" />
+    <link href="js/ux4g-min.css" rel="stylesheet" />
+    <link href="css/customAccessibility.css" rel="stylesheet" />
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Odibee+Sans&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="uwaw uw-light-theme gradient-head uwaw-initial paid_widget" id="uw-main" role="dialog" aria-modal="true" aria-labelledby="uw-heading">
+        <div class="relative second-panel">
+            <h2 id="uw-heading">Accessibility options <span class="inner-short-key">Ctrl+F2</span></h2>
+            <button type="button" aria-label="Close main navigation panel" class="uwaw-close" tabindex="1"></button>
+        </div>
+        <div class="uwaw-body">
+            <div class="h-scroll">
+                <div class="uwaw-features">
+                    <div class="uwaw-features__item reset-feature" id="featureItem">
+                        <button aria-label="Bigger Text" tabindex="2" id="btn-s9" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-bigger-text" role="img" aria-label="Bigger text icon" aria-hidden="true" aria-pressed="false"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Bigger Text</span>
+                            <div class="uwaw-features__item__steps reset-steps" id="featureSteps">
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                            </div>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <div class="uwaw-features__item reset-feature" id="featureItem-st" style="display:none">
+                        <button aria-label="Smaller Text" tabindex="3" id="btn-s17" class="uwaw-features__item__i" disabled="">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-smaller-text" role="img" aria-label="Smaller text icon" aria-hidden="true" aria-pressed="false"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Smaller Text</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIconSt" aria-live="polite" role="status"></span>
+                        </button>
+                    </div>
+                    <div class="uwaw-features__item reset-feature" id="featureItem-ts">
+                        <button aria-label="Text Spacing" tabindex="4" id="btn-s13" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-text-spacing" role="img" aria-label="Text spacing icon" aria-hidden="true" aria-pressed="false"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Text Spacing</span>
+                            <div class="uwaw-features__item__steps reset-steps" id="featureSteps-ts">
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                            </div>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-ts" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <div class="uwaw-features__item reset-feature" id="featureItem-lh">
+                        <button aria-label="Line Height" tabindex="5" id="btn-s12" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-line-hight" role="img" aria-label="Line height icon" aria-hidden="true" aria-pressed="false"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Line Height</span>
+                            <div class="uwaw-features__item__steps reset-steps" id="featureSteps-lh">
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                            </div>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-lh" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <div class="uwaw-features__item reset-feature" id="featureItem-df">
+                        <button aria-label="Dyslexia Friendly Font" aria-pressed="false" tabindex="6" id="btn-df" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-dyslexia-font" role="img" aria-label="Dyslexia friendly font icon" aria-hidden="true"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Dyslexia Friendly</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-df" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <div class="uwaw-features__item reset-feature" id="featureItem-adhd">
+                        <button aria-label="ADHD Mode" aria-pressed="false" tabindex="7" id="btn-adhd" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-adhd-friendly" role="img" aria-label="Icon ADHD Friendly icon" aria-hidden="true"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">ADHD Mode</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-adhd" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <!-- Saturate Widget -->
+                    <div class="uwaw-features__item reset-feature" id="featureItem-saturate">
+                        <button aria-label="Saturate Colors" aria-pressed="false" tabindex="8" id="btn-saturate" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-saturate" role="img" aria-label="Saturate icon" aria-hidden="true" id="saturate-text-0"></span>
+                                <span class="ux4g-icon icon-lowsaturate" role="img" aria-label="Low Saturate icon" aria-hidden="true" id="saturate-text-1" style="display: none;"></span>
+                                <span class="ux4g-icon icon-highsaturate" role="img" aria-label="High Saturate colors icon" aria-hidden="true" id="saturate-text-2" style="display: none;"></span>
+                                <span class="ux4g-icon icon-desaturate" role="img" aria-label="Desaturate icon" aria-hidden="true" id="saturate-text-3" style="display: none;"></span>
+                            </span>
+                            <div id="feature-container">
+                                <span class="uwaw-features__item__name saturate-text" id="saturate-detail-text-0">Saturation</span>
+                                <span class="uwaw-features__item__name saturate-text" id="saturate-detail-text-1" style="display: none;">Low Saturation</span>
+                                <span class="uwaw-features__item__name saturate-text" id="saturate-detail-text-2" style="display: none;">High Saturation</span>
+                                <span class="uwaw-features__item__name saturate-text" id="saturate-detail-text-3" style="display: none;">Desaturate</span>
+                            </div>
+                            <div class="uwaw-features__item__steps reset-steps" id="featureStepsSaturate">
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                                <span class="step uwaw-features__step"></span>
+                            </div>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-saturate" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <div class="uwaw-features__item reset-feature" id="featureItem-ht-dark">
+                        <button aria-label="Light Dark Theme" aria-pressed="false" tabindex="9" id="dark-btn" class="uwaw-features__item__i">
+                            <div class="uwaw-features__item__name">
+                                <div class="light_dark_icon">
+                                    <input type="checkbox" class="light_mode uwaw-featugres__item__i" id="checkbox" aria-label="Toggle light and dark mode" role="switch">
+                                    <label for="checkbox" class="checkbox-label">
+                                        <i class="fas fa-moon-stars">
+                                            <span class="ux4g-icon icon-moon" role="img" aria-label="Dark mode icon" aria-hidden="true"></span>
+                                        </i>
+                                        <i class="fas fa-sun">
+                                            <span class="ux4g-icon icon-sun" role="img" aria-label="Light mode icon" aria-hidden="true"></span>
+                                        </i>
+                                        <span class="ball"></span>
+                                    </label>
+                                </div>
+                                <span class="uwaw-features__item__name">Light-Dark</span>
+                            </div>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-ht-dark" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <!-- Invert Colors Widget -->
+                    <div class="uwaw-features__item reset-feature" id="featureItem-ic">
+                        <button aria-label="Invert Colors" aria-pressed="false" tabindex="10" id="btn-invert" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-invert" role="img" aria-label="Invert colors icon" aria-hidden="true"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Invert Colors</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-ic" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <div class="uwaw-features__item reset-feature" id="featureItem-ht">
+                        <button aria-pressed="false" aria-label="Highlight Links" tabindex="11" id="btn-s10" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-highlight-links" role="img" aria-label="Highlight links icon" aria-hidden="true"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Highlight Links</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-ht" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+
+                    <div class="uwaw-features__item reset-feature" id="featureItem_sp">
+                        <button aria-label="Text To Speech" tabindex="12" id="speak" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-speaker" role="img" aria-label="Text to speech icon" aria-hidden="true" aria-pressed="false"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Text To Speech</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon_sp" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+
+                    <div class="uwaw-features__item reset-feature" id="featureItem-Cursor">
+                        <button aria-label="Cursor Bigger" aria-pressed="false" tabindex="13" id="btn-cursor" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-cursor" role="img" aria-label="Cursor bigger icon" aria-hidden="true"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Cursor</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-cursor" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+
+                    <div class="uwaw-features__item reset-feature" id="featureItem-animate" style="display:none;">
+                        <button aria-label="Pause Animation" aria-pressed="false" tabindex="14" id="btn-animation" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-animation-pause" role="img" aria-label="Pause Animation icon" aria-hidden="true"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Pause Animation</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-animate" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+                    <div class="uwaw-features__item reset-feature" id="featureItem-hi">
+                        <button aria-label="Hide Images" aria-pressed="false" tabindex="15" id="btn-s11" class="uwaw-features__item__i">
+                            <span class="uwaw-features__item__icon">
+                                <span class="ux4g-icon icon-hide-images" role="img" aria-label="Hide images icon" aria-hidden="true"></span>
+                            </span>
+                            <span class="uwaw-features__item__name">Hide Images</span>
+                            <span class="tick-active uwaw-features__item__enabled reset-tick" id="tickIcon-hi" aria-live="polite" role="status" style="display: none;"></span>
+                        </button>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <!-- Reset Button -->
+        </div>
+        <div class="reset-panel">
+            <!-- copyright accessibility bar -->
+            <div class="copyrights-accessibility">
+                <button aria-label="Reset All Settings" tabindex="16" class="btn-reset-all" id="reset-all">
+                    <div class="reset-icon"></div>
+                    <div class="reset-btn-text">Reset All Settings</div>
+                </button>
+                
+            </div>
+        </div>
+    </div>
+
+
+
+    <button tabindex="1" aria-label="Accessibility Options" data-uw-trigger="true" aria-haspopup="dialog" aria-controls="uw-main" aria-expanded="false" id="uw-widget-custom-trigger" class="uw-widget-custom-trigger" style="zoom: 1;">
+    <!--<label class="short-key">Ctrl+F2</label>-->    
+    <img alt="icon" loading="lazy" src="data:image/svg+xml,%0A%3Csvg width='32' height='32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_1_1506)' fill='%23fff'%3E%3Cpath d='M16 7a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z'/%3E%3Cpath d='M27 7.05l-.028.008-.026.008a7.112 7.112 0 0 0-.188.055c-1.163.341-6.808 1.933-10.785 1.933-3.696 0-8.83-1.375-10.472-1.842A4.61 4.61 0 0 0 5 7.05c-1.188-.313-2 .893-2 1.996 0 1.092.98 1.612 1.972 1.985v.017l5.95 1.86c.609.232.771.47.85.677.259.662.053 1.972-.02 2.43l-.363 2.812L9.378 29.84l-.017.092-.014.08c-.145 1.009.596 1.988 2 1.988 1.225 0 1.766-.846 2-1.996.234-1.15 1.75-9.848 2.625-9.848s2.677 9.848 2.677 9.848c.235 1.15.775 1.996 2 1.996 1.408 0 2.15-.984 2-1.996a3.591 3.591 0 0 0-.047-.254l-2.04-10.92-.361-2.813c-.262-1.638-.052-2.18.02-2.306a.07.07 0 0 0 .005-.01c.067-.125.375-.405 1.092-.674l5.58-1.95c.034-.01.068-.02.101-.033 1-.375 2-.894 2-1.996 0-1.102-.811-2.31-1.999-1.998z'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_1_1506'%3E%3Cpath fill='%23fff' d='M0 0h32v32H0z'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E">
+    <span>Accessibility Options</span> 
+
+</button>
+
+
+
+
+
+
+
+    <!-- HERO -->
+    <section class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="video/Website_Hero_Video_Generation.mp4" type="video/mp4">
+        </video>
+
+        <div class="container content">
+            <h1 class="fw-bold">Chandra Bahadur</h1>
+            <h4>11+ Years Experience | UI/UX Designer & Web Expert</h4>
+            <h2>I Design Websites That Don’t Just Look Good — They Perform</h2>
+            <p>
+                I craft fast, responsive, and user-focused websites that enhance user experience and drive real results.
+            </p>
+            <p>
+                With over a decade of experience, I’ve worked on government and professional projects using modern design and development practices.
+            </p>
+        </div>
+    </section>
+
+
+    <!--<section class="hero">
+        <div class="container">
+          
+            <h1 class="fw-bold">Chandra Bahadur</h1>
+            <h4>11+ Years Experience | UI/UX Designer & Web Expert</h4>
+            <h2>I Design Websites That Don’t Just Look Good — They Perform</h2>
+     
+            <p>
+                I craft fast, responsive, and user-focused websites that enhance user experience and drive real results. </p>
+            <p>
+                With over a decade of experience, I’ve worked on government and professional projects using modern design and development practices.
+            </p>
+        </div>
+    </section>-->
+    <!-- SUMMARY -->
+    <section class="py-5 professionalSum">
+        <div class="container">
+      
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                    <div class="mypicBox">
+                        <img src="images/mypic2.jpg" class="img-fluid" />
+
+                    </div>
+                 
+                    </div>
+
+                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-12">
+                        <div class="professionContent">
+                            <h2 class="section-title">Professional Summary</h2>
+                            <p>
+                                Senior Website Designer with 11+ years of experience in UI/UX design and front-end development,
+                                specializing in creating scalable, user-centric, and high-performing digital experiences.
+                                Proven expertise in aligning design strategies with business goals to enhance user engagement,
+                                improve conversions, and deliver impactful web solutions.
+                            </p>
+                        </div>
+                      
+                    </div>
+                </div>
+           
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-5">
+                <h2 class="section-title">Professional Role & Leadership</h2>
+                <p class="text-secondary">Driving design excellence with strategy, leadership, and execution</p>
+            </div>
+
+            <!-- Cards -->
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="role-card">
+                        <h5 class="role-title">Strategic Direction</h5>
+                        <p class="role-text">
+                            Define design vision, standards, and overall user experience strategy to ensure consistency across all digital platforms.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="role-card">
+                        <h5 class="role-title">Team Mentorship</h5>
+                        <p class="role-text">
+                            Lead and mentor junior designers through design reviews, feedback sessions, and continuous skill development.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="role-card">
+                        <h5 class="role-title">Stakeholder Collaboration</h5>
+                        <p class="role-text">
+                            Act as a bridge between clients, business teams, and developers to translate complex requirements into effective design solutions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="role-card">
+                        <h5 class="role-title">Project Management</h5>
+                        <p class="role-text">
+                            Manage end-to-end design lifecycle, including planning, timelines, execution, and delivery of high-quality web projects.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <section class="py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-5">
+                <h2 class="section-title">Senior-Level Core Responsibilities</h2>
+                <p class="text-secondary">Driving innovation, performance, and scalable design solutions</p>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <h5 class="timeline-title">Advanced UI/UX Architecture</h5>
+                    <p class="timeline-text">
+                        Developing complex wireframes, user journeys, and interactive prototypes for enterprise-level SaaS and e-commerce platforms.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <h5 class="timeline-title">Optimization & Testing</h5>
+                    <p class="timeline-text">
+                        Leading data-driven design decisions through A/B testing and multivariate testing to improve user engagement and conversion rates.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <h5 class="timeline-title">Cross-Platform Performance</h5>
+                    <p class="timeline-text">
+                        Ensuring all designs are fully responsive, accessible (ADA compliant), and optimized for speed and scalability across devices.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <h5 class="timeline-title">Tech Stewardship</h5>
+                    <p class="timeline-text">
+                        Staying updated with emerging technologies like motion UI, progressive web apps, and AI-driven design tools to maintain a competitive edge.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="py-5 bg-light">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-5">
+                <h2 class="section-title">Essential Skills</h2>
+                <p class="text-secondary">Expertise built over 11+ years of experience</p>
+            </div>
+
+            <div class="row">
+
+                <!-- Design Tools -->
+                <div class="col-md-4">
+                    <div class="skill-box">
+                        <h5 class="skill-title">Expert Design Tools</h5>
+                        <p class="skill-text">
+                            Mastery of Adobe Photoshop, Illustrator, Figma, and Sketch for creating modern and visually engaging designs.
+                        </p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="col-md-4">
+                    <div class="skill-box">
+                        <h5 class="skill-title">Technical Literacy</h5>
+                        <p class="skill-text">
+                            Strong knowledge of HTML5, CSS3/SASS, and JavaScript (React/Angular) to ensure design feasibility and performance.
+                        </p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Skills -->
+                <div class="col-md-4">
+                    <div class="skill-box">
+                        <h5 class="skill-title">Business Acumen</h5>
+                        <p class="skill-text">
+                            Ability to align design strategies with business goals such as increasing conversions, engagement, and reducing bounce rates.
+                        </p>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 88%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title">Core Skills</h2>
+            <div class="row g-3">
+                <div class="col-md-3"><div class="card p-3">UI/UX Design</div></div>
+                <div class="col-md-3"><div class="card p-3">HTML5 & CSS3</div></div>
+                <div class="col-md-3"><div class="card p-3">Bootstrap 5</div></div>
+                <div class="col-md-3"><div class="card p-3">Responsive Design</div></div>
+                <div class="col-md-3"><div class="card p-3">JavaScript</div></div>
+                <div class="col-md-3"><div class="card p-3">Photoshop</div></div>
+                <div class="col-md-3"><div class="card p-3">Illustrator</div></div>
+                <div class="col-md-3"><div class="card p-3">SEO Basics</div></div>
+            </div>
+        </div>
+    </section>
+    <!-- EXPERIENCE -->
+    <section class="py-5 bg-light" >
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="card p-4">
+                <h5>MPOnline Limited</h5>
+                <p><strong>Senior Web Designer</strong> (2014 – Present)</p>
+                <ul>
+                    <li>Led design of government web portals with high usability</li>
+                    <li>Developed responsive mobile-first websites</li>
+                    <li>Created UI prototypes and reusable components</li>
+                    <li>Improved performance and user experience</li>
+                    <li>Collaborated with teams and mentored junior designers</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- PROJECTS -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="card p-4">
+                <ul>
+                    <li>UI/UX design for MPOnline platforms</li>
+                    <li>Responsive websites using Bootstrap</li>
+                    <li>Interactive dashboards and UI components</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- EDUCATION -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <p>MBA (Marketing & HR) – IPS Academy, Indore</p>
+            <p>Higher Secondary – Bonnie Foi Co-ed School</p>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Chandra Bahadur | Portfolio Website <a href="">Links</a></p>
+    </footer>
+
+    <!--<script src="https://cdn.ux4g.gov.in/tools/accessibility-widget.js" ></script>-->    
+
+    <script src="js/customAccessibility.js"></script>
+    <script src="js/accessibility-widget.js"></script>
+    <script>
+  const lenis = new Lenis({
+    duration: 1.2,
+    smooth: true
+  });
+
+  function raf(time) {
+    lenis.raf(time);
+    requestAnimationFrame(raf);
+  }
+
+  requestAnimationFrame(raf);
+    </script>
+ 
+    <!-- Cursor script -->
+    <script>
+const cursor = document.querySelector(".custom-cursor");
+
+document.addEventListener("mousemove", (e) => {
+  cursor.style.top = e.clientY + "px";
+  cursor.style.left = e.clientX + "px";
+});
+    </script>
+</body>
+</html>

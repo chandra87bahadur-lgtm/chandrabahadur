@@ -1,0 +1,155 @@
+﻿     body.big-text {
+    font-size: 120%;
+}
+
+body.bigger-text {
+    font-size: 140%;
+}
+
+body.text-spacing {
+    letter-spacing: 2px;
+    word-spacing: 4px;
+}
+
+body.line-height {
+    line-height: 2;
+}
+
+body.dyslexia-font {
+    font-family: OpenDyslexic, Arial, sans-serif;
+}
+
+body.dark-mode {
+    background: #121212;
+    color: #fff;
+}
+
+body.invert {
+    filter: invert(1);
+}
+
+body.highlight-links a {
+    background: yellow;
+    color: black;
+}
+
+body.hide-images img {
+    display: none;
+}
+
+body.pause-animations * {
+    animation: none !important;
+    transition: none !important;
+}
+
+body.big-cursor {
+    cursor: url('https://cur.cursors-4u.net/cursors/cur-2/cur116.cur'), auto;
+}
+#uw-main {
+    display: none;
+  position: fixed;
+  bottom:13px;
+  /*top: -1px;*/
+  right: 0px;
+  width: 450px;
+  /*height: 500px;*/
+    height: 483px;
+  background: #fff;
+  /*z-index: 9999;*/
+    z-index: 9999999 !important;
+  overflow-y: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+.uwaw-features__item__i[aria-pressed="true"] {
+    background: #007bff;
+    color: #fff;
+}
+
+.uwaw-features__item__i {
+    transition: all 0.3s ease;
+}
+/* Saturated */
+/* Default state */
+body.saturate-high {
+    filter: saturate(180%);
+}
+
+/* Optional: even higher mode */
+body.saturate-max {
+    filter: saturate(250%);
+}
+/* ADHD */
+/* ADHD Mode ON */
+body.adhd-mode {
+    font-size: 18px;
+    line-height: 1.8;
+    letter-spacing: 0.4px;
+    background-color: #f9fbfd;
+}
+
+/* Reduce distractions */
+body.adhd-mode * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+
+/* Center readable content */
+body.adhd-mode p,
+body.adhd-mode li {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Softer images */
+body.adhd-mode img,
+body.adhd-mode video {
+    filter: grayscale(20%) contrast(90%);
+}
+
+/* Highlight focus area on hover (optional) */
+body.adhd-mode p:hover {
+    background: #eef6ff;
+}
+
+/* Links more visible */
+body.adhd-mode a {
+    text-decoration: underline;
+    font-weight: 600;
+}
+/* Bigger texts */
+/* Default (Normal) */
+body {
+    font-size: 16px;
+}
+
+/* Step 1: Large */
+body.text-large {
+    font-size: 18px;
+}
+
+/* Step 2: Extra Large */
+body.text-xlarge {
+    font-size: 20px;
+}
+
+/* Optional: improve readability */
+body.text-large,
+body.text-xlarge {
+    line-height: 1.7;
+}
+/* Custom made */
+        #uw-main {
+            background: #ffffff2b;
+            backdrop-filter: blur(12px);
+        }
+.uwaw-body
+
+{
+      background: rgba(255, 255, 255, 0.15); /* transparent glass */
+    /*backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(12px);*/  
+
+}
